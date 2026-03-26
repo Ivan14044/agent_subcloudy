@@ -1,0 +1,8 @@
+.env
+data/agent.db
+data/logs/
+data/images/
+__pycache__/
+*.pyc
+.venv/
+.claude/
